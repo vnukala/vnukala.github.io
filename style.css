@@ -1091,3 +1091,20 @@ header.top nav.links a {
 }
 
 
+/* NEW research paper badge */
+
+.new-badge {
+  display: inline-block;
+  background-color: #7b9f8f;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1.4;
+  padding: 5px 12px;
+  border-radius: 3px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
