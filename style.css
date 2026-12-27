@@ -1167,3 +1167,19 @@ header.top nav.links a {
     grid-template-columns: 1fr;
   }
 }
+.teaching-cards {
+  align-items: stretch;
+}
+
+.teaching-cards > .teaching-card {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  align-self: stretch;
+}
+
+.teaching-card > .student-office-hours {
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid #e5e7eb;
+}
