@@ -1108,3 +1108,37 @@ header.top nav.links a {
   vertical-align: middle;
 }
 
+
+/* Student Office Hours */
+
+.student-office-hours {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.student-office-hours h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.student-office-hours p {
+  font-size: 0.85rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0 0 10px;
+}
+
+.office-hours-link {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+}
+
+.office-hours-link:hover {
+  opacity: 0.65;
+}
